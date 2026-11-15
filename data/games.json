@@ -2642,6 +2642,19 @@
       "purchaseModel": "subscription",
       "purchaseItems": "",
       "permissions": []
+    },
+    {
+      "slug": "tsukamu",
+      "title": "TSUKAMU",
+      "genre": "a claw machine game with real physics",
+      "mechanic": "Read each machine's quirks, steer the claw, and drop plush prizes in as few tries as you can across a run of machines.",
+      "storedData": "run progress, prize shelf, records, on-device play statistics, and settings",
+      "offlinePlayable": true,
+      "hasAds": false,
+      "hasRewardedAds": false,
+      "purchaseModel": "none",
+      "purchaseItems": "",
+      "permissions": []
     }
   ]
 }
