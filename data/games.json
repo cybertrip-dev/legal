@@ -1591,8 +1591,8 @@
       "offlinePlayable": true,
       "hasAds": false,
       "hasRewardedAds": false,
-      "purchaseModel": "subscription",
-      "purchaseItems": "Oriru Pro monthly and yearly subscriptions and a lifetime unlock",
+      "purchaseModel": "onetime",
+      "purchaseItems": "Oriru Pro (a one-time lifetime unlock, JPY 400)",
       "permissions": [
         "location",
         "motion",
