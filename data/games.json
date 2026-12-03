@@ -1375,6 +1375,23 @@
       "permissions": []
     },
     {
+      "slug": "mindforge",
+      "title": "MindForge",
+      "genre": "a collection of short, original puzzle games across eight skills",
+      "mechanic": "Follow an adaptive daily plan, take on the shared Daily Forge, and restore the MindForge World through linked expeditions where the result of one puzzle shapes the next.",
+      "storedData": "game results, progress, difficulty levels, optional on-device usage statistics, and settings",
+      "offlinePlayable": true,
+      "hasAds": false,
+      "hasRewardedAds": false,
+      "purchaseModel": "subscription",
+      "purchaseItems": "MindForge Plus, a monthly or annual auto-renewing subscription",
+      "permissions": [
+        "notifications"
+      ],
+      "android": true,
+      "handWritten": true
+    },
+    {
       "slug": "minefield",
       "title": "MINEFIELD",
       "genre": "a one-tap retro-CRT minesweeper game",
