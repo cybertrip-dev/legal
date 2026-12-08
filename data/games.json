@@ -736,6 +736,23 @@
       "permissions": []
     },
     {
+      "slug": "fatemirror",
+      "title": "FateMirror",
+      "genre": "a private self-reflection app with astrology, tarot and numerology as symbolic lenses",
+      "mechanic": "Discover an archetype from your own answers, take a two-minute daily ritual with a symbolic card, keep a private journal, and see what your reflections add up to.",
+      "storedData": "answers and results, optional birth details, daily rituals and readings, journal entries and moods, the people you add, growth progress, and settings",
+      "offlinePlayable": true,
+      "hasAds": false,
+      "hasRewardedAds": false,
+      "purchaseModel": "subscription",
+      "purchaseItems": "FateMirror Premium, a monthly or annual auto-renewing subscription",
+      "permissions": [
+        "notifications"
+      ],
+      "android": true,
+      "handWritten": true
+    },
+    {
       "slug": "fifteen",
       "title": "FIFTEEN",
       "genre": "a one-tap neon sliding-puzzle game",
