@@ -143,7 +143,8 @@ This policy explains how we collect, use, share and keep information about you i
 
 <h2 id="automated">7. Automated processing and human review</h2>
 <ul>
-  <li><strong>Photo screening</strong>: Photos sent in chats and profile photos are automatically screened by AI (Anthropic's Claude on Amazon Bedrock) to find illegal or harmful images.</li>
+  <li><strong>Photo screening</strong>: Photos sent in chats, group photos and profile photos are automatically screened by AI (Anthropic's Claude on Amazon Bedrock) to find illegal or harmful images. For voice notes we only check the file format, not what is said.</li>
+  <li><strong>Text checks</strong>: Our servers automatically check the text of messages and profile bios for banned words and for contact details (phone numbers, email addresses, links and the names of other messaging apps). This is a simple pattern match, not AI. A message that matches is still delivered, and is passed to our team to review as a report.</li>
   <li><strong>Child sexual abuse material</strong>: If an image is identified as child sexual abuse material, we quarantine it, automatically suspend the account, and report it to the authorities as the law requires (such as the US National Center for Missing &amp; Exploited Children, NCMEC). We use the IP address and time of an image upload only until the image has been checked (usually a few seconds) and do not normally keep them. Only when an image is identified as child sexual abuse material do we record that IP address and time with the account information and use them in the report. NCMEC may share reports with law enforcement in the US and other countries. We keep this record for as long as the law requires, even if the account is deleted.</li>
   <li><strong>Multiple reports</strong>: An account reported by several different people may automatically be prevented from starting new conversations while we review it.</li>
   <li>We do not use AI to analyze profiles or trips to find, recommend or rank people.</li>
@@ -264,7 +265,7 @@ This policy explains how we collect, use, share and keep information about you i
 <p>If a data breach occurs and the law requires it, we will report it to the Personal Information Protection Commission of Japan, the ICO or other authorities and notify you.</p>
 
 <h2 id="secrecy">16. Secrecy of communications</h2>
-<p>We protect the contents of your messages and calls as secrecy of communications under the Telecommunications Business Act of Japan. We only access or process their contents to deliver your messages, to review reported content, for the automated photo screening in section 7, with your consent, when required by law, or when urgently needed to protect someone's life or safety.</p>
+<p>We protect the contents of your messages and calls as secrecy of communications under the Telecommunications Business Act of Japan. We only access or process their contents to deliver your messages, to review reported content, for the automated checks in section 7 (photo screening and text checks) and our team's review of what they flag, with your consent, when required by law, or when urgently needed to protect someone's life or safety. When you create an account, we ask for your separate consent to the automated checks and that review, in the Community Guidelines checkbox.</p>
 
 <h2 id="storage">17. Storage on your device and cookies</h2>
 <p>The app stores your sign-in state, settings and cached copies on your device to make it faster. The advertising and analytics tools may store their own identifiers on your device (you can stop them as described in sections 10 and 11). These web pages do not use cookies.</p>
