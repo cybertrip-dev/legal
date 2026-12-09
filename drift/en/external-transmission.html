@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>External Data Transmission Policy &mdash; Drift</title>
+<link rel="alternate" hreflang="ja" href="https://cybertrip-dev.github.io/legal/drift/external-transmission.html">
+<link rel="alternate" hreflang="en" href="https://cybertrip-dev.github.io/legal/drift/en/external-transmission.html">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", Roboto, sans-serif;
+         max-width: 760px; margin: 32px auto; padding: 0 20px; line-height: 1.75; color: #1a1a2e; background: #ffffff; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; padding-bottom: 0.3rem; border-bottom: 1px solid #e3e6ef; }
+  h3 { font-size: 1.02rem; margin-top: 1.4rem; }
+  a { color: #0a63c9; }
+  nav { font-size: 0.9rem; line-height: 2; margin-bottom: 1.6rem; padding-bottom: 0.6rem; border-bottom: 1px solid #e3e6ef; }
+  nav a { margin-right: 0.9rem; white-space: nowrap; }
+  nav a[aria-current] { font-weight: 600; color: inherit; text-decoration: none; }
+  nav .lang { float: right; margin-right: 0; }
+  .updated { color: #666666; font-size: 0.9rem; margin-top: 0; }
+  .note { background: #f5f7fc; border-left: 3px solid #9fb3e6; padding: 10px 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.93rem; margin: 0.8rem 0; }
+  th { background: #f5f6fa; text-align: left; }
+  th, td { border: 1px solid #dde1ea; padding: 8px; vertical-align: top; }
+  footer { margin-top: 3rem; padding-top: 1rem; color: #666666; font-size: 0.85rem; border-top: 1px solid #e3e6ef; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121212; color: #e8e8ee; }
+    a { color: #7ab8ff; }
+    th { background: #1e1e26; }
+    th, td { border-color: #33343d; }
+    h2 { border-bottom-color: #33343d; }
+    nav { border-bottom-color: #33343d; }
+    footer { border-top-color: #33343d; }
+    .note { background: #1c2030; border-left-color: #4a5f99; }
+    table.stack tr { border-color: #33343d; }
+    table.stack td::before { color: #a0a3b1; }
+  }
+  tr > :first-child { min-width: 5.5em; }
+  @media (max-width: 600px) {
+    table.stack tr:first-child { display: none; }
+    table.stack tr { display: block; border: 1px solid #dde1ea; margin-bottom: 0.8rem; }
+    table.stack td { display: block; border: none; padding: 4px 10px; }
+    table.stack td::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 600; color: #666666; }
+  }
+</style>
+</head>
+<body>
+<nav><a class="lang" href="../external-transmission.html" lang="ja" hreflang="ja">日本語</a>
+<a href="./">Support</a>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+<a href="guidelines.html">Guidelines</a>
+<a href="external-transmission.html" aria-current="page">External transmission</a>
+<a href="account-deletion.html">Delete account</a></nav>
+<h1>External Data Transmission Policy &mdash; Drift</h1>
+<p class="updated">Effective: December 10, 2026</p>
+
+<p>To provide its features, the Drift app (provided by CYBERTRIP, INC.) uses tools such as SDKs that send information from your device to outside companies.
+As required by Article 27-12 of the Telecommunications Business Act of Japan, this page lists what information is sent, to whom and why. For how we handle personal information overall, see the <a href="privacy.html">Privacy Policy</a>.</p>
+
+<table class="stack">
+  <tr><th>Recipient</th><th>Information sent</th><th>Purpose</th><th>When sent and how to stop it</th></tr>
+  <tr>
+    <td data-label="Recipient">CYBERTRIP, INC. (our servers on Amazon Web Services)</td>
+    <td data-label="Information sent">Information you enter or send, location (if you allow it), device and app information, IP address</td>
+    <td data-label="Purpose">Providing the service</td>
+    <td data-label="When sent and how to stop it">When you use the app</td>
+  </tr>
+  <tr>
+    <td data-label="Recipient">Google LLC<br>Firebase Cloud Messaging<br><a href="https://firebase.google.com/support/privacy">Policy</a></td>
+    <td data-label="Information sent">Push notification token, app instance ID, device, operating system and app information</td>
+    <td data-label="Purpose">Delivering push notifications</td>
+    <td data-label="When sent and how to stop it">When you use the app. Turn off notifications in Settings &rarr; Notifications or in your device settings</td>
+  </tr>
+  <tr>
+    <td data-label="Recipient">Google LLC<br>Google Analytics for Firebase<br><a href="https://policies.google.com/privacy">Policy</a></td>
+    <td data-label="Information sent">App usage events (screens and actions), app instance ID, your Drift user ID, device, operating system and app information, IP address</td>
+    <td data-label="Purpose">Analyzing usage and improving the service</td>
+    <td data-label="When sent and how to stop it">Only when you turn on both Analytics and Third-Party Data Sharing in Settings &rarr; Privacy &rarr; Legal &amp; Consent. Turning either off stops it</td>
+  </tr>
+  <tr>
+    <td data-label="Recipient">Google LLC<br>Google Mobile Ads SDK (AdMob) and User Messaging Platform<br><a href="https://policies.google.com/technologies/partner-sites">Policy</a></td>
+    <td data-label="Information sent">Advertising identifier (the iOS IDFA only if you allow it), IP address, device, operating system and app information, records of ads shown and tapped, consent status</td>
+    <td data-label="Purpose">Showing and measuring ads, preventing fraud, and personalizing ads where you consent</td>
+    <td data-label="When sent and how to stop it">When ads are shown. Limit it with your iPhone's tracking setting, Settings &rarr; Privacy &rarr; Legal &amp; Consent &rarr; Ad privacy choices (where available in your region), or your Android advertising ID settings</td>
+  </tr>
+  <tr>
+    <td data-label="Recipient">Google LLC<br>Sign in with Google</td>
+    <td data-label="Information sent">Google account information, device information</td>
+    <td data-label="Purpose">Signing in with your Google account</td>
+    <td data-label="When sent and how to stop it">Only when you sign in with Google</td>
+  </tr>
+  <tr>
+    <td data-label="Recipient">Google LLC<br>Google Maps SDK for Android</td>
+    <td data-label="Information sent">Device and operating system information, IP address, the area of the map shown</td>
+    <td data-label="Purpose">Showing the map on Android</td>
+    <td data-label="When sent and how to stop it">While the map is open on Android</td>
+  </tr>
+  <tr>
+    <td data-label="Recipient">Apple Inc.<br>Sign in with Apple, push notifications (APNs), maps (MapKit)<br><a href="https://www.apple.com/legal/privacy/">Policy</a></td>
+    <td data-label="Information sent">Apple account information (when signing in), push notification token, the area of the map shown, device information</td>
+    <td data-label="Purpose">Signing in, notifications and showing the map on iPhone</td>
+    <td data-label="When sent and how to stop it">When you use each feature</td>
+  </tr>
+  <tr>
+    <td data-label="Recipient">Functional Software, Inc.<br>Sentry<br><a href="https://sentry.io/privacy/">Policy</a></td>
+    <td data-label="Information sent">Error details and context, device, operating system and app version, your Drift user ID, the country code of your main nationality, IP address</td>
+    <td data-label="Purpose">Finding and fixing bugs</td>
+    <td data-label="When sent and how to stop it">When an error happens. Turn off Crash &amp; error reports in Settings &rarr; Privacy &rarr; Legal &amp; Consent to stop it</td>
+  </tr>
+  <tr>
+    <td data-label="Recipient">Stripe, Inc.<br>Stripe Identity<br><a href="https://stripe.com/privacy">Policy</a></td>
+    <td data-label="Information sent">Images of your ID, a selfie, device and browser information, IP address</td>
+    <td data-label="Purpose">Age verification (matching your ID and face)</td>
+    <td data-label="When sent and how to stop it">Only when you verify your age</td>
+  </tr>
+  <tr>
+    <td data-label="Recipient">Cloudflare, Inc.<br>Call relay (TURN)<br><a href="https://www.cloudflare.com/privacypolicy/">Policy</a></td>
+    <td data-label="Information sent">IP address, encrypted audio and video of calls</td>
+    <td data-label="Purpose">Relaying calls when devices cannot connect directly</td>
+    <td data-label="When sent and how to stop it">Only during calls</td>
+  </tr>
+  <tr>
+    <td data-label="Recipient">Unsplash Inc.<br>Image delivery<br><a href="https://unsplash.com/privacy">Policy</a></td>
+    <td data-label="Information sent">IP address, device and app information, the image shown (a photo of a destination country or city)</td>
+    <td data-label="Purpose">Showing photos of trip destinations</td>
+    <td data-label="When sent and how to stop it">When trip cards and similar screens are shown</td>
+  </tr>
+</table>
+
+<p>In addition, when you tap a map or calendar link, the place or event details are sent to that service (such as Google Maps or Google Calendar).</p>
+<p>Contact: <a href="mailto:support@cybertrip.jp">support@cybertrip.jp</a></p>
+<footer><p>&copy; 2026 CYBERTRIP, INC. &middot; <a href="mailto:support@cybertrip.jp">support@cybertrip.jp</a></p></footer>
+</body>
+</html>
