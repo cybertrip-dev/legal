@@ -619,6 +619,27 @@
       "permissions": []
     },
     {
+      "slug": "drift",
+      "title": "Drift",
+      "genre": "a travel app for solo travelers to meet other travelers and do things together in the same city",
+      "mechanic": "Add your trip, find travelers and groups with the same destination and dates, and talk through messages, calls and group chats.",
+      "storedData": "account, profile, trips, messages, location sharing choices, and settings",
+      "offlinePlayable": false,
+      "hasAds": true,
+      "hasRewardedAds": false,
+      "purchaseModel": "none",
+      "purchaseItems": "",
+      "permissions": [
+        "camera",
+        "microphone",
+        "location",
+        "notifications",
+        "photos"
+      ],
+      "android": true,
+      "handWritten": true
+    },
+    {
       "slug": "drift-courier",
       "title": "Drift Courier",
       "genre": "a one-tap delivery run with no throttle at all",
