@@ -90,7 +90,7 @@
   <tr><td>グループと地図のコメント</td><td>グループの名前・説明・写真・行き先・有効期限・集まりの日時と場所（任意）、メンバーと参加の申請、地図に置いた短いコメント</td></tr>
   <tr><td>安全のための情報</td><td>通報の内容（通報されたメッセージやプロフィールの写しを含みます）、ブロックとミュート、運営の対応の記録</td></tr>
   <tr><td>年齢確認</td><td>確認の結果と時刻、確認の手続きの ID。身分証の画像と自撮りは Stripe が扱い、当社には届きません（6 章）</td></tr>
-  <tr><td>お問い合わせ</td><td>あなたが書いた内容、アプリの版、端末の情報</td></tr>
+  <tr><td>お問い合わせ</td><td>あなたが書いた内容、返信先のメールアドレス（入力した場合）、アプリの版、端末の情報</td></tr>
   <tr><td>同意の記録</td><td>同意した規約・ポリシーの種類と版、同意と撤回の時刻、そのときの IP アドレスとユーザーエージェント</td></tr>
   <tr><td>端末と利用の情報</td><td>IP アドレス、端末の機種・OS・アプリの版・言語、アクセスの時刻、プッシュ通知のトークン、エラーの記録、アプリの使い方の記録（オンにした場合だけ）、広告の識別子（iPhone の IDFA は許可した場合だけ）</td></tr>
 </table>
@@ -161,7 +161,8 @@
 <p>本サービスの運営のため、次の事業者に情報の取扱いを任せています（委託）。当社は契約で、委託先に適切な安全管理を求め、監督します。</p>
 <table class="stack">
   <tr><th>事業者</th><th>任せている内容</th><th>扱われる国・地域</th></tr>
-  <tr><td data-label="事業者">Amazon Web Services, Inc.</td><td data-label="任せている内容">サーバー、データベース、写真と音声の保存、メールの送信、写真の AI による審査（Amazon Bedrock）</td><td data-label="扱われる国・地域">日本（東京。写真の審査は東京と大阪）</td></tr>
+  <tr><td data-label="事業者">Amazon Web Services, Inc.</td><td data-label="任せている内容">サーバー、データベース、写真と音声の保存、メールの送信（お問い合わせを当社の受信箱に届けるメールを含みます）、写真の AI による審査（Amazon Bedrock）</td><td data-label="扱われる国・地域">日本（東京。写真の審査は東京と大阪）</td></tr>
+  <tr><td data-label="事業者">Microsoft Corporation</td><td data-label="任せている内容">当社のメール（Microsoft 365）。お問い合わせを受け取る受信箱と、お問い合わせへのお返事</td><td data-label="扱われる国・地域">日本</td></tr>
   <tr><td data-label="事業者">Cloudflare, Inc.</td><td data-label="任せている内容">DNS、通話の中継（TURN）</td><td data-label="扱われる国・地域">世界の各地</td></tr>
   <tr><td data-label="事業者">Google LLC</td><td data-label="任せている内容">プッシュ通知（Firebase Cloud Messaging）、利用状況の分析（Firebase Analytics。オンにした場合）、Google でのサインイン、Android の地図</td><td data-label="扱われる国・地域">米国ほか</td></tr>
   <tr><td data-label="事業者">Apple Inc.</td><td data-label="任せている内容">Apple でのサインイン、iPhone へのプッシュ通知、iPhone の地図</td><td data-label="扱われる国・地域">米国ほか</td></tr>
@@ -219,7 +220,7 @@
   <tr><td>データの受け取りの ZIP ファイル</td><td>用意してから 7 日</td></tr>
   <tr><td>メールの確認コード</td><td>2 日</td></tr>
   <tr><td>同意の記録</td><td>同意をいただいたことの証明として保存（アカウントの削除のときに IP アドレスとユーザーエージェントを消します）</td></tr>
-  <tr><td>お問い合わせ</td><td>アカウントを削除するまで</td></tr>
+  <tr><td>お問い合わせ</td><td>アカウントを削除するまで。当社の受信箱に届いたメールの写しは、受け取ってから 1 年で消します（アカウントを削除した後も、この間は残ります）</td></tr>
   <tr><td>サーバーのログ</td><td>アプリのログは 7 日。不正なアクセスを防ぐための通信の記録（IP アドレスなど）は最大 30 日</td></tr>
   <tr><td>データベースのバックアップ</td><td>7 日</td></tr>
   <tr><td>Google と Sentry が持つ分析とエラーの記録</td><td>各社の保存の設定に従います</td></tr>
