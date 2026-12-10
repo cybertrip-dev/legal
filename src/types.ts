@@ -46,6 +46,12 @@ export interface Game {
    * 列挙が不要なら空文字（括弧ごと省略される）。
    */
   purchaseItems: string;
+  /**
+   * サブスクが広告を消す以外にくれる物。動詞句で、末尾にピリオドを付けない。例: "unlocks the 10 pro stages"。
+   * "removes all ads and {subscriptionPerk}." の穴に入る。purchaseModel が "subscription" のときだけ使える。
+   * 無ければ「"Remove Ads" サブスクは広告を消す」という従来の文面のまま（他のゲームのページは変わらない）。
+   */
+  subscriptionPerk?: string;
   /** 実際に要求する端末機能。無ければ空配列。 */
   permissions: Permission[];
   /** Google Play でも配信しているか。広告 ID・Play Billing・Play での解約方法の記述を足す。 */
