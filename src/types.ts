@@ -1,5 +1,6 @@
 /** 収益化モデル。サポートページの「Subscription / Purchases」節の出し分けに使う。 */
-export type PurchaseModel = "subscription" | "onetime" | "none";
+/** "both" はサブスクと買い切りの両方を売るゲーム（2026-12 時点で wire-nerve のみ）。 */
+export type PurchaseModel = "subscription" | "onetime" | "both" | "none";
 
 /** 端末機能の利用許可。プライバシーポリシーに開示義務がある項目のみ。 */
 export type Permission =
@@ -58,6 +59,11 @@ export interface Game {
    * 「載せる（索引に出る・掃除の対象外）が、生成はしない」を表す。
    */
   handWritten?: boolean;
+  /**
+   * このゲームのプライバシーポリシーだけ文面が変わったときの「Last updated」。
+   * 無ければ games.json 全体の lastUpdated を使う。全ページの日付を動かさずに済む。
+   */
+  lastUpdated?: string;
 }
 
 export interface GamesFile {

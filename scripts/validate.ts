@@ -38,6 +38,10 @@ function checkGame(game: Game): void {
   }
   if (/^(your|the) /i.test(game.storedData)) fail(at, "storedData の先頭に Your/The は不要");
 
+  if (game.lastUpdated !== undefined && !/^[A-Z][a-z]+ \d{1,2}, \d{4}$/.test(game.lastUpdated)) {
+    fail(at, `lastUpdated は "July 18, 2026" 形式にすること: "${game.lastUpdated}"`);
+  }
+
   if (game.purchaseModel === "none" && game.purchaseItems) {
     fail(at, "purchaseModel が none なのに purchaseItems がある");
   }

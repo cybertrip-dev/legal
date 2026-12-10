@@ -2624,14 +2624,15 @@
       "title": "WIRE NERVE",
       "genre": "a one-finger neon steady-hand arcade game",
       "mechanic": "Drag one finger to steer a point of light down the center of a narrowing high-voltage corridor, collect charge nodes to build your combo, and see how far you get before you touch a wall.",
-      "storedData": "distance records, player name, charges, XP, unlocked circuit skins, streaks, daily bests, mission progress, and settings",
+      "storedData": "distance records, player name, charges, XP, unlocked circuit skins, streaks, daily bests, mission progress, the date of the last rating request, and settings",
       "offlinePlayable": true,
       "hasAds": true,
-      "hasRewardedAds": false,
-      "purchaseModel": "subscription",
+      "hasRewardedAds": true,
+      "purchaseModel": "both",
       "purchaseItems": "",
       "permissions": [],
-      "android": true
+      "android": true,
+      "lastUpdated": "December 10, 2026"
     },
     {
       "slug": "wobble-tower",
