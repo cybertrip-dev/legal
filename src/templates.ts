@@ -106,8 +106,11 @@ export function supportPage(game: Game, meta: GamesFile): string {
 few business days.</p>`);
 
   if (game.purchaseModel === "subscription") {
+    const what = game.subscriptionPerk
+      ? `The optional subscription removes all ads and ${esc(game.subscriptionPerk)}.`
+      : 'The optional "Remove Ads" subscription removes all ads.';
     sections.push(`<h2>Subscription</h2>
-<p>The optional "Remove Ads" subscription removes all ads. Manage or cancel it any time
+<p>${what} Manage or cancel it any time
 in iOS <strong>Settings &rarr; [your name] &rarr; Subscriptions</strong>.</p>${
       game.android
         ? `\n<p>On Android, manage or cancel it in <strong>Google Play &rarr; Payments &amp;
@@ -152,7 +155,9 @@ export function privacyPage(game: Game, meta: GamesFile): string {
   if (game.hasAds || game.hasRewardedAds) {
     const removal =
       game.purchaseModel === "subscription"
-        ? 'You can remove all ads by purchasing the optional "Remove Ads" subscription.'
+        ? game.subscriptionPerk
+          ? `You can remove all ads with the optional subscription, which also ${esc(game.subscriptionPerk)}.`
+          : 'You can remove all ads by purchasing the optional "Remove Ads" subscription.'
         : game.purchaseModel === "onetime"
           ? 'You can remove all ads with the one-time "Remove Ads" purchase.'
           : game.purchaseModel === "both"

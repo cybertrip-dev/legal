@@ -2426,16 +2426,18 @@
     {
       "slug": "timber-chop",
       "title": "TIMBER CHOP",
-      "genre": "a one-tap neon tree-chopping arcade game",
-      "mechanic": "Tap the left or right half of the screen to swing your axe into that side of the trunk. Each chop drops the next section toward you, so read the branches above and always strike from the side that is clear.",
-      "storedData": "scores, player name, chips, XP, unlocked skins, daily records, streaks, mission progress, and settings",
+      "genre": "a two-woodcutter rhythm chopping game",
+      "mechanic": "Two woodcutters stand on either side of a giant tree that slides down toward a spinning saw. Tap the left or right half of the screen on the beat to chop each branch as it reaches the line, and work your way from EASY to HARD across 19 stages.",
+      "storedData": "scores and stage records, last chosen stage, player name, chips, XP, unlocked axes, Daily Run records, streaks, mission progress, subscription status, ad timing, a short error log, and settings",
       "offlinePlayable": true,
       "hasAds": true,
-      "hasRewardedAds": false,
+      "hasRewardedAds": true,
       "purchaseModel": "subscription",
       "purchaseItems": "",
+      "subscriptionPerk": "unlocks the 10 pro stages",
       "permissions": [],
-      "android": true
+      "android": true,
+      "lastUpdated": "December 10, 2026"
     },
     {
       "slug": "times-tap",
