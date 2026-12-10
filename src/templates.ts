@@ -118,6 +118,15 @@ subscriptions &rarr; Subscriptions</strong>.</p>`
     const items = game.purchaseItems ? ` (${esc(game.purchaseItems)})` : "";
     sections.push(`<h2>Purchases</h2>
 <p>${wrap(`All purchases${items} are one-time, non-consumable products &mdash; there is no subscription. If you reinstall the app or switch devices, use <strong>Settings &rarr; Restore purchases</strong> inside the game to restore them.`)}</p>`);
+  } else if (game.purchaseModel === "both") {
+    sections.push(`<h2>Removing ads</h2>
+<p>${wrap(`Ads can be removed in two ways: the optional "Remove Ads" subscription, or a one-time purchase that never renews. Manage or cancel the subscription any time in iOS <strong>Settings &rarr; [your name] &rarr; Subscriptions</strong>.`)}</p>${
+      game.android
+        ? `\n<p>On Android, manage or cancel it in <strong>Google Play &rarr; Payments &amp;
+subscriptions &rarr; Subscriptions</strong>.</p>`
+        : ""
+    }
+<p>${wrap(`If you reinstall the app or switch devices, use <strong>Restore purchase</strong> on the game's ad-free screen to restore either one.`)}</p>`);
   }
 
   sections.push(`<h2>Privacy</h2>
@@ -130,7 +139,7 @@ export function privacyPage(game: Game, meta: GamesFile): string {
   const sections: string[] = [];
 
   sections.push(`<h1>Privacy Policy &mdash; ${esc(game.title)}</h1>
-<p class="updated">Last updated: ${meta.lastUpdated}</p>`);
+<p class="updated">Last updated: ${game.lastUpdated ?? meta.lastUpdated}</p>`);
 
   sections.push(
     `<p>${wrap(`${esc(game.title)} ("the app") is published by ${meta.publisher} ("we", "us"). This policy explains what data the app handles.`)}</p>`,
@@ -146,7 +155,9 @@ export function privacyPage(game: Game, meta: GamesFile): string {
         ? 'You can remove all ads by purchasing the optional "Remove Ads" subscription.'
         : game.purchaseModel === "onetime"
           ? 'You can remove all ads with the one-time "Remove Ads" purchase.'
-          : "";
+          : game.purchaseModel === "both"
+            ? 'You can remove all ads with the optional "Remove Ads" subscription or with a one-time purchase.'
+            : "";
     const rewarded = game.hasRewardedAds
       ? "Rewarded ads are always optional and never gate game content."
       : "";
@@ -207,6 +218,12 @@ StoreKit. We never receive your payment details. Apple's privacy policy applies:
 through the App Store using StoreKit. We never receive your payment details.
 Apple's privacy policy applies:
 <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></p>${androidBilling}`);
+  } else if (game.purchaseModel === "both") {
+    sections.push(`<h2>Purchases</h2>
+<p>The subscription and the one-time purchase are processed by <strong>Apple</strong>
+through the App Store using StoreKit. We never receive your payment details.
+Apple's privacy policy applies:
+<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></p>${androidBilling}`);
   }
 
   sections.push(`<h2>Children</h2>
@@ -229,7 +246,7 @@ personal information from them.</p>`);
       `  <li>Revoke ${label} access any time in iOS <strong>${path}</strong>.</li>`,
     );
   }
-  if (game.purchaseModel === "subscription") {
+  if (game.purchaseModel === "subscription" || game.purchaseModel === "both") {
     choices.push(`  <li>Manage or cancel the subscription in <strong>Settings &rarr; [your name] &rarr;
       Subscriptions</strong>.</li>`);
     if (game.android) {
