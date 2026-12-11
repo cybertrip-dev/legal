@@ -82,7 +82,7 @@ This policy explains how we collect, use, share and keep information about you i
 <p>We receive the following information from you, from your device, or through other companies' services.</p>
 <table>
   <tr><th>Category</th><th>Details</th></tr>
-  <tr><td>Account</td><td>Email address, your Apple or Google account ID (if you sign in with them), a hash of your password (if you register with email and password; we never store the password itself), and your signed-in devices (device name, operating system and last used time)</td></tr>
+  <tr><td>Account</td><td>Email address, your Apple or Google account ID (if you sign in with them), your password (if you register with email and password; our sign-in service (Amazon Cognito) keeps it in a secure form, and we never store the password or its hash ourselves), and your signed-in devices (device name, operating system and last used time)</td></tr>
   <tr><td>Profile</td><td>Name (first and last), date of birth, gender, nationalities (up to five), photos, bio, languages, interests, travel purpose, MBTI type, occupation, education and social media accounts (optional fields only if you add them)</td></tr>
   <tr><td>Trips</td><td>Destinations, dates, the people you connect with on a trip, and trip summaries (numbers of connections, messages and reunions)</td></tr>
   <tr><td>Location</td><td>Your device's current location (precise, if you allow it) and places you pick on the map. See section 5</td></tr>
@@ -217,7 +217,7 @@ This policy explains how we collect, use, share and keep information about you i
   <tr><td>Records of child sexual abuse material incidents</td><td>As long as the law requires</td></tr>
   <tr><td>Records that stop suspended people from signing up again</td><td>3 years after deletion, kept only as keyed hashes that cannot be reversed</td></tr>
   <tr><td>Your data export ZIP file</td><td>7 days after it is ready</td></tr>
-  <tr><td>Email verification codes</td><td>2 days</td></tr>
+  <tr><td>Records of email verification steps (the codes themselves are held by Amazon Cognito)</td><td>24 hours</td></tr>
   <tr><td>Consent records</td><td>Kept as proof of your consent (your IP address and user agent are deleted when you delete your account)</td></tr>
   <tr><td>Support requests</td><td>Until you delete your account. The copies in our email inbox are deleted 1 year after we receive them (they stay for that time even after you delete your account)</td></tr>
   <tr><td>Server logs</td><td>7 days for app logs. Up to 30 days for network records used to block attacks (such as IP addresses)</td></tr>
@@ -259,7 +259,7 @@ This policy explains how we collect, use, share and keep information about you i
   <li><strong>Organization</strong>: We have a person responsible and procedures for reporting and responding to incidents such as leaks.</li>
   <li><strong>People</strong>: Everyone who handles personal information is bound by confidentiality and trained.</li>
   <li><strong>Physical</strong>: Data is stored in cloud facilities with controlled access, and we protect the devices we use against loss and theft.</li>
-  <li><strong>Technical</strong>: Encryption in transit (TLS) and at rest, access control and logging, secure password storage (Argon2id), and monitoring for unauthorized access.</li>
+  <li><strong>Technical</strong>: Encryption in transit (TLS) and at rest, access control and logging, secure password storage (handled by our sign-in service, Amazon Cognito), and monitoring for unauthorized access.</li>
   <li><strong>Understanding the environment abroad</strong>: Data is stored in Japan (Tokyo). Where providers in the US or other countries handle data, we take security measures based on an understanding of the laws of those countries (section 9).</li>
 </ul>
 <p>If a data breach occurs and the law requires it, we will report it to the Personal Information Protection Commission of Japan, the UK Information Commission or other authorities and notify you.</p>
