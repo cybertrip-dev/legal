@@ -619,6 +619,27 @@
       "permissions": []
     },
     {
+      "slug": "drift",
+      "title": "Drift",
+      "genre": "a travel app for solo travelers to meet other travelers and do things together in the same city",
+      "mechanic": "Add your trip, find travelers and groups with the same destination and dates, and talk through messages, calls and group chats.",
+      "storedData": "account, profile, trips, messages, location sharing choices, and settings",
+      "offlinePlayable": false,
+      "hasAds": true,
+      "hasRewardedAds": false,
+      "purchaseModel": "none",
+      "purchaseItems": "",
+      "permissions": [
+        "camera",
+        "microphone",
+        "location",
+        "notifications",
+        "photos"
+      ],
+      "android": true,
+      "handWritten": true
+    },
+    {
       "slug": "drift-courier",
       "title": "Drift Courier",
       "genre": "a one-tap delivery run with no throttle at all",
@@ -734,6 +755,23 @@
       "purchaseModel": "subscription",
       "purchaseItems": "",
       "permissions": []
+    },
+    {
+      "slug": "fatemirror",
+      "title": "FateMirror",
+      "genre": "a private self-reflection app with astrology, tarot and numerology as symbolic lenses",
+      "mechanic": "Discover an archetype from your own answers, take a two-minute daily ritual with a symbolic card, keep a private journal, and see what your reflections add up to.",
+      "storedData": "answers and results, optional birth details, daily rituals and readings, journal entries and moods, the people you add, growth progress, and settings",
+      "offlinePlayable": true,
+      "hasAds": false,
+      "hasRewardedAds": false,
+      "purchaseModel": "subscription",
+      "purchaseItems": "FateMirror Premium, a monthly or annual auto-renewing subscription",
+      "permissions": [
+        "notifications"
+      ],
+      "android": true,
+      "handWritten": true
     },
     {
       "slug": "fifteen",
@@ -1375,6 +1413,23 @@
       "permissions": []
     },
     {
+      "slug": "mindforge",
+      "title": "MindForge",
+      "genre": "a collection of short, original puzzle games across eight skills",
+      "mechanic": "Follow an adaptive daily plan, take on the shared Daily Forge, and restore the MindForge World through linked expeditions where the result of one puzzle shapes the next.",
+      "storedData": "game results, progress, difficulty levels, optional on-device usage statistics, and settings",
+      "offlinePlayable": true,
+      "hasAds": false,
+      "hasRewardedAds": false,
+      "purchaseModel": "subscription",
+      "purchaseItems": "MindForge Plus, a monthly or annual auto-renewing subscription",
+      "permissions": [
+        "notifications"
+      ],
+      "android": true,
+      "handWritten": true
+    },
+    {
       "slug": "minefield",
       "title": "MINEFIELD",
       "genre": "a one-tap retro-CRT minesweeper game",
@@ -1591,8 +1646,8 @@
       "offlinePlayable": true,
       "hasAds": false,
       "hasRewardedAds": false,
-      "purchaseModel": "subscription",
-      "purchaseItems": "Oriru Pro monthly and yearly subscriptions and a lifetime unlock",
+      "purchaseModel": "onetime",
+      "purchaseItems": "Oriru Pro (a one-time lifetime unlock, JPY 400)",
       "permissions": [
         "location",
         "motion",
@@ -2371,16 +2426,18 @@
     {
       "slug": "timber-chop",
       "title": "TIMBER CHOP",
-      "genre": "a one-tap neon tree-chopping arcade game",
-      "mechanic": "Tap the left or right half of the screen to swing your axe into that side of the trunk. Each chop drops the next section toward you, so read the branches above and always strike from the side that is clear.",
-      "storedData": "scores, player name, chips, XP, unlocked skins, daily records, streaks, mission progress, and settings",
+      "genre": "a two-woodcutter rhythm chopping game",
+      "mechanic": "Two woodcutters stand on either side of a giant tree that slides down toward a spinning saw. Tap the left or right half of the screen on the beat to chop each branch as it reaches the line, and work your way from EASY to HARD across 19 stages.",
+      "storedData": "scores and stage records, last chosen stage, player name, chips, XP, unlocked axes, Daily Run records, streaks, mission progress, subscription status, ad timing, a short error log, and settings",
       "offlinePlayable": true,
       "hasAds": true,
-      "hasRewardedAds": false,
+      "hasRewardedAds": true,
       "purchaseModel": "subscription",
       "purchaseItems": "",
+      "subscriptionPerk": "unlocks the 10 pro stages",
       "permissions": [],
-      "android": true
+      "android": true,
+      "lastUpdated": "December 10, 2026"
     },
     {
       "slug": "times-tap",
@@ -2569,14 +2626,15 @@
       "title": "WIRE NERVE",
       "genre": "a one-finger neon steady-hand arcade game",
       "mechanic": "Drag one finger to steer a point of light down the center of a narrowing high-voltage corridor, collect charge nodes to build your combo, and see how far you get before you touch a wall.",
-      "storedData": "distance records, player name, charges, XP, unlocked circuit skins, streaks, daily bests, mission progress, and settings",
+      "storedData": "distance records, player name, charges, XP, unlocked circuit skins, streaks, daily bests, mission progress, the date of the last rating request, and settings",
       "offlinePlayable": true,
       "hasAds": true,
-      "hasRewardedAds": false,
-      "purchaseModel": "subscription",
+      "hasRewardedAds": true,
+      "purchaseModel": "both",
       "purchaseItems": "",
       "permissions": [],
-      "android": true
+      "android": true,
+      "lastUpdated": "December 10, 2026"
     },
     {
       "slug": "wobble-tower",

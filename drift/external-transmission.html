@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外部送信ポリシー &mdash; Drift</title>
+<link rel="alternate" hreflang="ja" href="https://cybertrip-dev.github.io/legal/drift/external-transmission.html">
+<link rel="alternate" hreflang="en" href="https://cybertrip-dev.github.io/legal/drift/en/external-transmission.html">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", Roboto, sans-serif;
+         max-width: 760px; margin: 32px auto; padding: 0 20px; line-height: 1.75; color: #1a1a2e; background: #ffffff; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; padding-bottom: 0.3rem; border-bottom: 1px solid #e3e6ef; }
+  h3 { font-size: 1.02rem; margin-top: 1.4rem; }
+  a { color: #0a63c9; }
+  nav { font-size: 0.9rem; line-height: 2; margin-bottom: 1.6rem; padding-bottom: 0.6rem; border-bottom: 1px solid #e3e6ef; }
+  nav a { margin-right: 0.9rem; white-space: nowrap; }
+  nav a[aria-current] { font-weight: 600; color: inherit; text-decoration: none; }
+  nav .lang { float: right; margin-right: 0; }
+  .updated { color: #666666; font-size: 0.9rem; margin-top: 0; }
+  .note { background: #f5f7fc; border-left: 3px solid #9fb3e6; padding: 10px 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.93rem; margin: 0.8rem 0; }
+  th { background: #f5f6fa; text-align: left; }
+  th, td { border: 1px solid #dde1ea; padding: 8px; vertical-align: top; }
+  footer { margin-top: 3rem; padding-top: 1rem; color: #666666; font-size: 0.85rem; border-top: 1px solid #e3e6ef; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121212; color: #e8e8ee; }
+    a { color: #7ab8ff; }
+    th { background: #1e1e26; }
+    th, td { border-color: #33343d; }
+    h2 { border-bottom-color: #33343d; }
+    nav { border-bottom-color: #33343d; }
+    footer { border-top-color: #33343d; }
+    .note { background: #1c2030; border-left-color: #4a5f99; }
+    table.stack tr { border-color: #33343d; }
+    table.stack td::before { color: #a0a3b1; }
+  }
+  tr > :first-child { min-width: 5.5em; }
+  @media (max-width: 600px) {
+    table.stack tr:first-child { display: none; }
+    table.stack tr { display: block; border: 1px solid #dde1ea; margin-bottom: 0.8rem; }
+    table.stack td { display: block; border: none; padding: 4px 10px; }
+    table.stack td::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 600; color: #666666; }
+  }
+</style>
+</head>
+<body>
+<nav><a class="lang" href="en/external-transmission.html" lang="en" hreflang="en">English</a>
+<a href="./">サポート</a>
+<a href="privacy.html">プライバシー</a>
+<a href="terms.html">利用規約</a>
+<a href="guidelines.html">ガイドライン</a>
+<a href="external-transmission.html" aria-current="page">外部送信</a>
+<a href="account-deletion.html">アカウントの削除</a></nav>
+<h1>外部送信ポリシー &mdash; Drift</h1>
+<p class="updated">発効日: 2026年12月10日</p>
+
+<p>アプリ「Drift」（提供: CYBERTRIP, INC.）は、機能を提供するため、あなたの端末から外部の事業者へ情報を送る仕組み（SDK など）を使っています。
+電気通信事業法第 27 条の 12 に基づき、送られる情報・送り先・目的をお知らせします。個人情報の扱いの全体は、<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<table class="stack">
+  <tr><th>送り先</th><th>送られる情報</th><th>目的</th><th>送られるとき・止め方</th></tr>
+  <tr>
+    <td data-label="送り先">CYBERTRIP, INC.（当社のサーバー。Amazon Web Services 上）</td>
+    <td data-label="送られる情報">あなたが入力・送信した情報、位置情報（許可した場合）、端末とアプリの情報、IP アドレス</td>
+    <td data-label="目的">本サービスの提供</td>
+    <td data-label="送られるとき・止め方">アプリを使うとき</td>
+  </tr>
+  <tr>
+    <td data-label="送り先">Google LLC<br>Firebase Cloud Messaging<br><a href="https://firebase.google.com/support/privacy">ポリシー</a></td>
+    <td data-label="送られる情報">プッシュ通知のトークン、アプリのインスタンスの ID、端末・OS・アプリの情報</td>
+    <td data-label="目的">プッシュ通知を届けるため</td>
+    <td data-label="送られるとき・止め方">アプリを使うとき。通知は「設定 → 通知」か端末の設定で止められます</td>
+  </tr>
+  <tr>
+    <td data-label="送り先">Google LLC<br>Google Analytics for Firebase<br><a href="https://policies.google.com/privacy?hl=ja">ポリシー</a></td>
+    <td data-label="送られる情報">アプリの使い方の記録（画面と操作）、アプリのインスタンスの ID、当社の利用者 ID、端末・OS・アプリの情報、IP アドレス</td>
+    <td data-label="目的">利用状況の分析とサービスの改善</td>
+    <td data-label="送られるとき・止め方">「設定 → プライバシー → 法的事項＆同意」で「アナリティクス」と「サードパーティへのデータ共有」の両方をオンにしたときだけ。どちらかをオフにすると止まります</td>
+  </tr>
+  <tr>
+    <td data-label="送り先">Google LLC<br>Google Mobile Ads SDK（AdMob）と User Messaging Platform<br><a href="https://policies.google.com/technologies/partner-sites?hl=ja">ポリシー</a></td>
+    <td data-label="送られる情報">広告の識別子（iPhone の IDFA は許可した場合だけ）、IP アドレス、端末・OS・アプリの情報、広告の表示と操作の記録、同意の状態</td>
+    <td data-label="目的">広告の表示・効果の測定・不正の防止、同意がある場合のパーソナライズ</td>
+    <td data-label="送られるとき・止め方">広告を表示するとき。iPhone のトラッキングの設定、「設定 → プライバシー → 法的事項＆同意 → 広告のプライバシーの選択」（表示される地域の場合）、Android の広告 ID の設定で制限できます</td>
+  </tr>
+  <tr>
+    <td data-label="送り先">Google LLC<br>Google でのサインイン</td>
+    <td data-label="送られる情報">Google のアカウントの情報、端末の情報</td>
+    <td data-label="目的">Google のアカウントでのサインイン</td>
+    <td data-label="送られるとき・止め方">Google でサインインするときだけ</td>
+  </tr>
+  <tr>
+    <td data-label="送り先">Google LLC<br>Google Maps SDK for Android</td>
+    <td data-label="送られる情報">端末・OS の情報、IP アドレス、地図の表示の範囲</td>
+    <td data-label="目的">Android での地図の表示</td>
+    <td data-label="送られるとき・止め方">Android で地図を開いているとき</td>
+  </tr>
+  <tr>
+    <td data-label="送り先">Apple Inc.<br>Apple でのサインイン、プッシュ通知（APNs）、地図（MapKit）<br><a href="https://www.apple.com/jp/legal/privacy/">ポリシー</a></td>
+    <td data-label="送られる情報">Apple のアカウントの情報（サインインのとき）、プッシュ通知のトークン、地図の表示の範囲、端末の情報</td>
+    <td data-label="目的">サインイン・通知・iPhone での地図の表示</td>
+    <td data-label="送られるとき・止め方">それぞれの機能を使うとき</td>
+  </tr>
+  <tr>
+    <td data-label="送り先">Functional Software, Inc.<br>Sentry<br><a href="https://sentry.io/privacy/">ポリシー</a></td>
+    <td data-label="送られる情報">エラーの内容と起きたときの状況、端末・OS・アプリの版、当社の利用者 ID、主な国籍の国のコード、IP アドレス</td>
+    <td data-label="目的">不具合の検知と修正</td>
+    <td data-label="送られるとき・止め方">エラーが起きたとき。「設定 → プライバシー → 法的事項＆同意 → クラッシュとエラーの報告」をオフにすると止まります</td>
+  </tr>
+  <tr>
+    <td data-label="送り先">Stripe, Inc.<br>Stripe Identity<br><a href="https://stripe.com/jp/privacy">ポリシー</a></td>
+    <td data-label="送られる情報">身分証の画像、自撮りの写真、端末とブラウザの情報、IP アドレス</td>
+    <td data-label="目的">年齢の確認（身分証と顔の照合）</td>
+    <td data-label="送られるとき・止め方">年齢確認をするときだけ</td>
+  </tr>
+  <tr>
+    <td data-label="送り先">Cloudflare, Inc.<br>通話の中継（TURN）<br><a href="https://www.cloudflare.com/ja-jp/privacypolicy/">ポリシー</a></td>
+    <td data-label="送られる情報">IP アドレス、通話の暗号化された音声と映像</td>
+    <td data-label="目的">端末どうしが直接つながらないときの通話の中継</td>
+    <td data-label="送られるとき・止め方">通話をするときだけ</td>
+  </tr>
+  <tr>
+    <td data-label="送り先">Unsplash Inc.<br>画像の配信<br><a href="https://unsplash.com/privacy">ポリシー</a></td>
+    <td data-label="送られる情報">IP アドレス、端末とアプリの情報、表示する画像（行き先の国や都市の写真）</td>
+    <td data-label="目的">旅の行き先の写真の表示</td>
+    <td data-label="送られるとき・止め方">旅のカードなどを表示するとき</td>
+  </tr>
+</table>
+
+<p>このほか、あなたが地図や予定表のリンクを押したときは、その場所や予定の情報が、そのサービス（Google マップ、Google カレンダーなど）に送られます。</p>
+<p>お問い合わせ: <a href="mailto:support@cybertrip.jp">support@cybertrip.jp</a></p>
+<footer><p>&copy; 2026 CYBERTRIP, INC. &middot; <a href="mailto:support@cybertrip.jp">support@cybertrip.jp</a></p></footer>
+</body>
+</html>

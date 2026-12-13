@@ -38,10 +38,23 @@ function checkGame(game: Game): void {
   }
   if (/^(your|the) /i.test(game.storedData)) fail(at, "storedData の先頭に Your/The は不要");
 
+  if (game.lastUpdated !== undefined && !/^[A-Z][a-z]+ \d{1,2}, \d{4}$/.test(game.lastUpdated)) {
+    fail(at, `lastUpdated は "July 18, 2026" 形式にすること: "${game.lastUpdated}"`);
+  }
+
   if (game.purchaseModel === "none" && game.purchaseItems) {
     fail(at, "purchaseModel が none なのに purchaseItems がある");
   }
   if (game.purchaseItems.trim().endsWith(".")) fail(at, "purchaseItems の末尾にピリオドは不要");
+
+  // "removes all ads and {subscriptionPerk}." に収まる形か
+  if (game.subscriptionPerk !== undefined) {
+    if (game.purchaseModel !== "subscription") {
+      fail(at, "subscriptionPerk は purchaseModel が subscription のときだけ使える");
+    }
+    if (!/^[a-z]/.test(game.subscriptionPerk)) fail(at, "subscriptionPerk は小文字の動詞で始めること");
+    if (game.subscriptionPerk.trim().endsWith(".")) fail(at, "subscriptionPerk の末尾にピリオドは不要");
+  }
 
   // 広告除去を売っているのに広告が無い、という矛盾
   if (!game.hasAds && !game.hasRewardedAds && /remove ads/i.test(game.purchaseItems)) {
