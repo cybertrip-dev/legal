@@ -2713,6 +2713,19 @@
       "purchaseModel": "none",
       "purchaseItems": "",
       "permissions": []
+    },
+    {
+      "slug": "maglings",
+      "title": "MAGLINGS",
+      "genre": "a minimalist sorting game with magnetic creatures",
+      "mechanic": "Drag red circles to the left pen and blue squares to the right pen, and keep opposite poles apart so they never touch.",
+      "storedData": "best scores and runs, collection and skin progress, daily results, and settings",
+      "offlinePlayable": true,
+      "hasAds": true,
+      "hasRewardedAds": true,
+      "purchaseModel": "none",
+      "purchaseItems": "",
+      "permissions": []
     }
   ]
 }
