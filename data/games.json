@@ -2726,6 +2726,21 @@
       "purchaseModel": "none",
       "purchaseItems": "",
       "permissions": []
+    },
+    {
+      "slug": "dokyo-warikan",
+      "title": "ワリシェア",
+      "genre": "a roommate cost-splitting app",
+      "mechanic": "Record rent, utilities, and advances with your housemates, and see who pays whom how much at the end of the month.",
+      "storedData": "members, expenses, recurring costs, settlements, and settings",
+      "offlinePlayable": true,
+      "hasAds": false,
+      "hasRewardedAds": false,
+      "purchaseModel": "both",
+      "purchaseItems": "",
+      "permissions": [],
+      "handWritten": true,
+      "lastUpdated": "December 19, 2026"
     }
   ]
 }
