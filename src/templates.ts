@@ -92,6 +92,25 @@ const PERMISSION_SETTINGS: Record<Permission, { label: string; path: string }> =
   health: { label: "health data", path: "Settings &rarr; Privacy &amp; Security &rarr; Health" },
 };
 
+/** 広告 SDK が自動で集めるデータの内訳。Google の Play 向け開示資料（play-data-disclosure）の分類に合わせる。 */
+const AD_DATA_DETAILS = `
+<p>In more detail, Google's advertising SDK automatically collects the following data and
+shares it with Google for advertising, analytics, and fraud prevention:</p>
+<ul>
+  <li><strong>Approximate location</strong> &mdash; the IP address may be used to estimate the
+      general location of the device. The app itself never asks for access to your location.</li>
+  <li><strong>App interactions</strong> &mdash; such as app launches, taps, and video views.</li>
+  <li><strong>Crash logs and diagnostics</strong> &mdash; information about how the app and the
+      SDK perform.</li>
+  <li><strong>Device identifiers</strong> &mdash; such as the advertising ID.</li>
+</ul>`;
+
+/** 文中でのサブスクの呼び名。名前が決まっていれば引用符で添える。 */
+function subscriptionLabel(game: Game): string {
+  const name = game.subscriptionName ?? (game.subscriptionPerk ? "" : "Remove Ads");
+  return name ? `"${esc(name)}" subscription` : "subscription";
+}
+
 export function supportPage(game: Game, meta: GamesFile): string {
   const sections: string[] = [];
 
@@ -107,8 +126,8 @@ few business days.</p>`);
 
   if (game.purchaseModel === "subscription") {
     const what = game.subscriptionPerk
-      ? `The optional subscription removes all ads and ${esc(game.subscriptionPerk)}.`
-      : 'The optional "Remove Ads" subscription removes all ads.';
+      ? `The optional ${subscriptionLabel(game)} removes all ads and ${esc(game.subscriptionPerk)}.`
+      : `The optional ${subscriptionLabel(game)} removes all ads.`;
     sections.push(`<h2>Subscription</h2>
 <p>${what} Manage or cancel it any time
 in iOS <strong>Settings &rarr; [your name] &rarr; Subscriptions</strong>.</p>${
@@ -156,8 +175,8 @@ export function privacyPage(game: Game, meta: GamesFile): string {
     const removal =
       game.purchaseModel === "subscription"
         ? game.subscriptionPerk
-          ? `You can remove all ads with the optional subscription, which also ${esc(game.subscriptionPerk)}.`
-          : 'You can remove all ads by purchasing the optional "Remove Ads" subscription.'
+          ? `You can remove all ads with the optional ${subscriptionLabel(game)}, which also ${esc(game.subscriptionPerk)}.`
+          : `You can remove all ads by purchasing the optional ${subscriptionLabel(game)}.`
         : game.purchaseModel === "onetime"
           ? 'You can remove all ads with the one-time "Remove Ads" purchase.'
           : game.purchaseModel === "both"
@@ -189,7 +208,7 @@ region, ads may be personalized or non-personalized.</p>
       <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
   <li>How Google uses data from apps that use its services:
       <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
-</ul>${closing ? `\n<p>${wrap(closing)}</p>` : ""}`);
+</ul>${game.adDataDetails ? AD_DATA_DETAILS : ""}${closing ? `\n<p>${wrap(closing)}</p>` : ""}`);
   } else {
     sections.push(`<h2>Advertising</h2>
 <p>The app does not show ads and does not include any advertising or analytics SDK.</p>`);

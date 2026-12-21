@@ -56,6 +56,17 @@ function checkGame(game: Game): void {
     if (game.subscriptionPerk.trim().endsWith(".")) fail(at, "subscriptionPerk の末尾にピリオドは不要");
   }
 
+  if (game.subscriptionName !== undefined) {
+    if (game.purchaseModel !== "subscription") {
+      fail(at, "subscriptionName は purchaseModel が subscription のときだけ使える");
+    }
+    if (!game.subscriptionName.trim()) fail(at, "subscriptionName が空");
+  }
+
+  if (game.adDataDetails && !game.hasAds && !game.hasRewardedAds) {
+    fail(at, "広告が無いのに adDataDetails が付いている");
+  }
+
   // 広告除去を売っているのに広告が無い、という矛盾
   if (!game.hasAds && !game.hasRewardedAds && /remove ads/i.test(game.purchaseItems)) {
     fail(at, "広告が無いのに Remove Ads を販売している");
