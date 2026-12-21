@@ -52,6 +52,16 @@ export interface Game {
    * 無ければ「"Remove Ads" サブスクは広告を消す」という従来の文面のまま（他のゲームのページは変わらない）。
    */
   subscriptionPerk?: string;
+  /**
+   * ゲーム内とストアでのサブスクの名前。例: "Premium"。purchaseModel が "subscription" のときだけ使える。
+   * 無ければ、subscriptionPerk 無しは "Remove Ads"、有りは名前なし（従来の文面のまま）。
+   */
+  subscriptionName?: string;
+  /**
+   * 広告 SDK が自動で集めるデータ（IP アドレスからのおおよその位置・操作・クラッシュ/診断・端末の識別子）を
+   * 項目ごとに書く。Google Play の「データ セーフティ」の申告と内容をそろえるゲームで true にする。
+   */
+  adDataDetails?: boolean;
   /** 実際に要求する端末機能。無ければ空配列。 */
   permissions: Permission[];
   /** Google Play でも配信しているか。広告 ID・Play Billing・Play での解約方法の記述を足す。 */

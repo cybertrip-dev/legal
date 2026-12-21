@@ -2082,8 +2082,12 @@
       "hasRewardedAds": true,
       "purchaseModel": "subscription",
       "purchaseItems": "",
+      "subscriptionName": "Premium",
+      "subscriptionPerk": "unlocks all 30 stages and all four city themes",
       "permissions": [],
-      "android": true
+      "android": true,
+      "adDataDetails": true,
+      "lastUpdated": "December 21, 2026"
     },
     {
       "slug": "sand-sculptor",
