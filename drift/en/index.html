@@ -23,9 +23,17 @@
   th { background: #f5f6fa; text-align: left; }
   th, td { border: 1px solid #dde1ea; padding: 8px; vertical-align: top; }
   footer { margin-top: 3rem; padding-top: 1rem; color: #666666; font-size: 0.85rem; border-top: 1px solid #e3e6ef; }
+  tr > :first-child { min-width: 5.5em; }
+  @media (max-width: 600px) {
+    table.stack tr:first-child { display: none; }
+    table.stack tr { display: block; border: 1px solid #dde1ea; margin-bottom: 0.8rem; }
+    table.stack td { display: block; border: none; padding: 4px 10px; }
+    table.stack td::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 600; color: #666666; }
+  }
   @media (prefers-color-scheme: dark) {
     body { background: #121212; color: #e8e8ee; }
     a { color: #7ab8ff; }
+    .updated, footer { color: #a0a3b1; }
     th { background: #1e1e26; }
     th, td { border-color: #33343d; }
     h2 { border-bottom-color: #33343d; }
@@ -34,13 +42,6 @@
     .note { background: #1c2030; border-left-color: #4a5f99; }
     table.stack tr { border-color: #33343d; }
     table.stack td::before { color: #a0a3b1; }
-  }
-  tr > :first-child { min-width: 5.5em; }
-  @media (max-width: 600px) {
-    table.stack tr:first-child { display: none; }
-    table.stack tr { display: block; border: 1px solid #dde1ea; margin-bottom: 0.8rem; }
-    table.stack td { display: block; border: none; padding: 4px 10px; }
-    table.stack td::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 600; color: #666666; }
   }
 </style>
 </head>
@@ -78,7 +79,7 @@ Someone you block can no longer see your profile or message you. Your block list
 <h3>How do other people see my location?</h3>
 <p>When Settings &rarr; Privacy &rarr; Location Sharing is on, other people see only an approximate position rounded to an area of about 100 m on the map. Your exact location is never shown. Turn it off to disappear from the map.</p>
 <h3>How do I start chatting or calling?</h3>
-<p>To confirm that you are 18 or older, you first need to complete age verification with Stripe Identity (a photo ID and a selfie). Go to Settings &rarr; Account &rarr; Identity Verification.</p>
+<p>To confirm that you are 18 or older, you first need to complete age verification with Stripe Identity (a photo ID and a selfie). Go to Settings &rarr; Account &rarr; Age verification.</p>
 <h3>How do I get a copy of my data?</h3>
 <p>Go to Settings &rarr; Privacy &rarr; Request full export (with photos) to receive a ZIP file with your data.</p>
 <h3>How do I turn off notifications?</h3>

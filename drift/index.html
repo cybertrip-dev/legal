@@ -23,9 +23,17 @@
   th { background: #f5f6fa; text-align: left; }
   th, td { border: 1px solid #dde1ea; padding: 8px; vertical-align: top; }
   footer { margin-top: 3rem; padding-top: 1rem; color: #666666; font-size: 0.85rem; border-top: 1px solid #e3e6ef; }
+  tr > :first-child { min-width: 5.5em; }
+  @media (max-width: 600px) {
+    table.stack tr:first-child { display: none; }
+    table.stack tr { display: block; border: 1px solid #dde1ea; margin-bottom: 0.8rem; }
+    table.stack td { display: block; border: none; padding: 4px 10px; }
+    table.stack td::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 600; color: #666666; }
+  }
   @media (prefers-color-scheme: dark) {
     body { background: #121212; color: #e8e8ee; }
     a { color: #7ab8ff; }
+    .updated, footer { color: #a0a3b1; }
     th { background: #1e1e26; }
     th, td { border-color: #33343d; }
     h2 { border-bottom-color: #33343d; }
@@ -34,13 +42,6 @@
     .note { background: #1c2030; border-left-color: #4a5f99; }
     table.stack tr { border-color: #33343d; }
     table.stack td::before { color: #a0a3b1; }
-  }
-  tr > :first-child { min-width: 5.5em; }
-  @media (max-width: 600px) {
-    table.stack tr:first-child { display: none; }
-    table.stack tr { display: block; border: 1px solid #dde1ea; margin-bottom: 0.8rem; }
-    table.stack td { display: block; border: none; padding: 4px 10px; }
-    table.stack td::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 600; color: #666666; }
   }
 </style>
 </head>
@@ -78,7 +79,7 @@ Drift は CYBERTRIP, INC. が提供しています。18 歳以上の方が使え
 <h3>自分の位置は、ほかの人にどう見えますか</h3>
 <p>「設定 → プライバシー → 位置情報の共有」がオンのとき、ほかの人の地図には、約 100 m の範囲に丸めたおおよその位置だけが出ます。正確な位置は見せません。オフにすると、地図から消えます。</p>
 <h3>チャットや通話を始めるには</h3>
-<p>18 歳以上であることを確かめるため、最初に年齢確認（Stripe Identity による身分証と自撮りの確認）が必要です。「設定 → アカウント → 本人確認」から行えます。</p>
+<p>18 歳以上であることを確かめるため、最初に年齢確認（Stripe Identity による身分証と自撮りの確認）が必要です。「設定 → アカウント → 年齢確認」から行えます。</p>
 <h3>自分のデータを受け取るには</h3>
 <p>「設定 → プライバシー → 写真を含む完全なデータをリクエスト」から、あなたのデータをまとめた ZIP ファイルを受け取れます。</p>
 <h3>通知を止めるには</h3>
