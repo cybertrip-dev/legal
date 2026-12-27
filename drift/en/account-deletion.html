@@ -23,9 +23,17 @@
   th { background: #f5f6fa; text-align: left; }
   th, td { border: 1px solid #dde1ea; padding: 8px; vertical-align: top; }
   footer { margin-top: 3rem; padding-top: 1rem; color: #666666; font-size: 0.85rem; border-top: 1px solid #e3e6ef; }
+  tr > :first-child { min-width: 5.5em; }
+  @media (max-width: 600px) {
+    table.stack tr:first-child { display: none; }
+    table.stack tr { display: block; border: 1px solid #dde1ea; margin-bottom: 0.8rem; }
+    table.stack td { display: block; border: none; padding: 4px 10px; }
+    table.stack td::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 600; color: #666666; }
+  }
   @media (prefers-color-scheme: dark) {
     body { background: #121212; color: #e8e8ee; }
     a { color: #7ab8ff; }
+    .updated, footer { color: #a0a3b1; }
     th { background: #1e1e26; }
     th, td { border-color: #33343d; }
     h2 { border-bottom-color: #33343d; }
@@ -34,13 +42,6 @@
     .note { background: #1c2030; border-left-color: #4a5f99; }
     table.stack tr { border-color: #33343d; }
     table.stack td::before { color: #a0a3b1; }
-  }
-  tr > :first-child { min-width: 5.5em; }
-  @media (max-width: 600px) {
-    table.stack tr:first-child { display: none; }
-    table.stack tr { display: block; border: 1px solid #dde1ea; margin-bottom: 0.8rem; }
-    table.stack td { display: block; border: none; padding: 4px 10px; }
-    table.stack td::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 600; color: #666666; }
   }
 </style>
 </head>
@@ -77,7 +78,7 @@ To prevent impersonation, we may contact you to confirm it is you. Once confirme
   <li>Your account (email address, links to Apple and Google, password, sign-in sessions, push notification tokens)</li>
   <li>Your profile (name, photos, bio, interests, languages and so on) and privacy settings</li>
   <li>Your trips, connections and trip summaries</li>
-  <li>Photos and voice notes you sent. The text of your messages is deleted, and they appear as &ldquo;deleted message&rdquo; in other people's conversations</li>
+  <li>Photos and voice messages you sent. The text of your messages is deleted, and they appear as &ldquo;deleted message&rdquo; in other people's conversations</li>
   <li>Call records and conversation membership records</li>
   <li>Your location and map notes</li>
   <li>Groups you created (handed over to the longest-standing member if there are other members), your group memberships and join requests</li>
