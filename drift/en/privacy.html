@@ -85,6 +85,7 @@ This policy explains how we collect, use, share and keep information about you i
   <tr><th>Category</th><th>Details</th></tr>
   <tr><td>Account</td><td>Email address, your Apple or Google account ID (if you sign in with them), your password (if you register with email and password; our sign-in service (Amazon Cognito) keeps it in a secure form, and we never store the password or its hash ourselves), and your signed-in devices (device name, operating system and last used time)</td></tr>
   <tr><td>Profile</td><td>Name (first and last), date of birth, gender, nationalities (up to five), photos, bio, languages, interests, travel purpose, MBTI type, occupation, education and social media accounts (optional fields only if you add them)</td></tr>
+  <tr><td>Photo check (optional, only if you do it)</td><td>The selfie you take for the check (used only for the comparison and never stored; see section 7), and which main photo was checked and when</td></tr>
   <tr><td>Trips</td><td>Destinations, dates, the people you connect with on a trip, and trip summaries (numbers of connections, messages and reunions)</td></tr>
   <tr><td>Location</td><td>Your device's current location (precise, if you allow it) and places you pick on the map. See section 5</td></tr>
   <tr><td>Messages and calls</td><td>One-to-one and group messages (text, photos and voice messages), read status, and call records (who, when and how long). We do not record the audio or video of calls</td></tr>
@@ -110,6 +111,7 @@ This policy explains how we collect, use, share and keep information about you i
   <li>To analyze usage (only if you turn it on)</li>
   <li>To show ads and measure them</li>
   <li>To comply with the law, respond to requests to exercise your rights, and resolve disputes</li>
+  <li>To run the optional photo check, which compares a selfie with your main photo and adds a badge (see section 7)</li>
 </ol>
 <p>If we want to use information for any other purpose, we will tell you first and ask for your consent where the law requires it.</p>
 
@@ -123,11 +125,12 @@ This policy explains how we collect, use, share and keep information about you i
   <tr><td>Analytics and personalized ads</td><td>Consent, which you can withdraw at any time</td></tr>
   <tr><td>Non-personalized ads</td><td>Legitimate interests in offering the service for free. Where ads store or read information on your device, consent</td></tr>
   <tr><td>Legal compliance (purpose 12)</td><td>Legal obligation and legitimate interests</td></tr>
+  <tr><td>Photo check (purpose 13)</td><td>Your explicit consent, which we ask for each time before you take the selfie</td></tr>
 </table>
 
 <h2 id="visible">5. What other users can see, and your location</h2>
 <ul>
-  <li><strong>Profile</strong>: In Settings &rarr; Privacy you choose who can see your profile: Everyone, Connections or Nobody. Others see only your first name. Your last name is shown only to your connections.</li>
+  <li><strong>Profile</strong>: In Settings &rarr; Privacy you choose who can see your profile: Everyone, Connections or Nobody. Others see only your first name. Your last name is shown only to your connections. If you do the photo check (section 7), they also see a “Photo checked” badge.</li>
   <li><strong>Trips</strong>: Your destination and dates are visible to travelers going to the same destination on overlapping dates. People who can see your profile can see the destination of your current trip.</li>
   <li><strong>Location</strong>: When Location Sharing is on, other people see only an approximate position rounded to about 100 m on the map. We keep your last location (before rounding) on our servers for 24 hours only and delete it immediately when you stop sharing or deactivate your account. We do not keep a location history.</li>
   <li><strong>Online status</strong>: When it is on, others can see whether you are online.</li>
@@ -139,6 +142,7 @@ This policy explains how we collect, use, share and keep information about you i
 <h2 id="age">6. Confirming your age</h2>
 <p>You must be 18 or older to use the service. We ask for your date of birth when you register, and people under 18 cannot register. You cannot change your date of birth later.</p>
 <p>We do not verify anyone's identity or age with ID documents or photos of their face. This means we have not checked whether other users' names, ages or photos are real. When you meet someone in person, please be careful and follow our <a href="guidelines.html">safety tips</a>.</p>
+<p>The optional photo check (section 7) is not an identity check or an age check. A “Photo checked” badge only means that a selfie the person took looked like the same person as their main photo.</p>
 
 <h2 id="automated">7. Automated processing and human review</h2>
 <ul>
@@ -149,6 +153,15 @@ This policy explains how we collect, use, share and keep information about you i
   <li>We do not use AI to analyze profiles or trips to find, recommend or rank people.</li>
 </ul>
 <p>The suspension and the restriction on starting new conversations described above can be decisions with a significant effect on you that are made solely by automated processing. If you disagree with any of these decisions, choose “Appeal a decision” in Contact Us in the app, or contact <a href="mailto:support@cybertrip.jp">support@cybertrip.jp</a>. A person will review it, listen to your point of view and make a new decision.</p>
+<h3 id="photo-check">Photo check (optional)</h3>
+<p>If you choose Profile &rarr; Photo check, we compare a selfie you take on the spot with your main photo, using a face comparison service (Amazon Rekognition from Amazon Web Services, in Tokyo). If they look like the same person, your profile gets a “Photo checked” badge. You can use every feature of the app without it.</p>
+<ul>
+  <li><strong>Consent</strong>: We explain this before you take the selfie, and compare the photos only if you agree.</li>
+  <li><strong>Purpose</strong>: We use the comparison only to decide whether to add the badge, not for ads, analytics or sign-in. We do not sell your selfie, and we do not share it with anyone other than Amazon Web Services, which processes it for us.</li>
+  <li><strong>How long we keep it</strong>: We discard your selfie as soon as the comparison is done and never store it. We also never receive or store data that describes your facial features as numbers. We keep only which main photo was checked, when it was checked, and a record of your consent (see section 12).</li>
+  <li><strong>What it does not check</strong>: It does not check your name, age or identity.</li>
+  <li><strong>Removing the badge</strong>: The badge goes away when you change your main photo.</li>
+</ul>
 
 <h2 id="sharing">8. Sharing and service providers</h2>
 <p>We do not sell your personal information. We do not share it with third parties without your consent, except:</p>
@@ -160,7 +173,7 @@ This policy explains how we collect, use, share and keep information about you i
 <p>We use the following service providers (processors) to run the service. Our contracts require them to protect your information, and we supervise them.</p>
 <table class="stack">
   <tr><th>Provider</th><th>What they do for us</th><th>Where</th></tr>
-  <tr><td data-label="Provider">Amazon Web Services, Inc.</td><td data-label="What they do for us">Servers, databases, sign-in (Amazon Cognito), storage of photos and audio, sending email (including the emails that deliver your support requests to our inbox), and AI screening of photos (Amazon Bedrock)</td><td data-label="Where">Japan (Tokyo, and Tokyo or Osaka for photo screening)</td></tr>
+  <tr><td data-label="Provider">Amazon Web Services, Inc.</td><td data-label="What they do for us">Servers, databases, sign-in (Amazon Cognito), storage of photos and audio, sending email (including the emails that deliver your support requests to our inbox), AI screening of photos (Amazon Bedrock), and comparing faces for the photo check (Amazon Rekognition)</td><td data-label="Where">Japan (Tokyo, and Tokyo or Osaka for photo screening)</td></tr>
   <tr><td data-label="Provider">Microsoft Corporation</td><td data-label="What they do for us">Our email (Microsoft 365): the inbox that receives your support requests, and our replies</td><td data-label="Where">Japan</td></tr>
   <tr><td data-label="Provider">Cloudflare, Inc.</td><td data-label="What they do for us">DNS and call relay (TURN)</td><td data-label="Where">Worldwide</td></tr>
   <tr><td data-label="Provider">Google LLC</td><td data-label="What they do for us">Push notifications (Firebase Cloud Messaging), usage analytics (Firebase Analytics, only if you turn it on), Sign in with Google, and maps on Android</td><td data-label="Where">US and other countries</td></tr>
@@ -204,6 +217,8 @@ This policy explains how we collect, use, share and keep information about you i
 <table>
   <tr><th>Information</th><th>How long</th></tr>
   <tr><td>Account, profile, trips and connections</td><td>Until you delete your account. Deletion starts after a 14-day grace period, and within 30 days of your request we delete the data or make it impossible to identify you</td></tr>
+  <tr><td>Your photo check selfie</td><td>Not stored (discarded as soon as the comparison is done)</td></tr>
+  <tr><td>Photo check records (which main photo was checked and when)</td><td>Until you delete your account (a new check replaces the old record)</td></tr>
   <tr><td>Your last location</td><td>24 hours (immediately when you stop sharing or deactivate your account)</td></tr>
   <tr><td>Messages</td><td>3 years after the last activity in the conversation. Messages you delete are erased after 30 days (backups may keep them for up to 7 more days)</td></tr>
   <tr><td>Call records</td><td>12 months</td></tr>
@@ -244,7 +259,7 @@ This policy explains how we collect, use, share and keep information about you i
 <p>Depending on where you live (for example California, Virginia, Colorado, Connecticut, Utah, Texas or Oregon), you have the right to know about and get a copy of the personal information we collect, to ask us to delete or correct it, to opt out of the sale or sharing of personal information and of targeted advertising, and not to be treated differently for using your rights. You can use an authorized agent (we will check their authority). If we deny your request, you can appeal by emailing us with &ldquo;Appeal&rdquo; in the subject.</p>
 <ul>
   <li><strong>Sale and sharing</strong>: We do not sell personal information for money. Google receiving advertising identifiers for personalized ads may count as &ldquo;sharing&rdquo; or targeted advertising under state laws. You can opt out as described in section 10.</li>
-  <li><strong>Sensitive personal information</strong>: We use your precise location, account login details and the contents of your messages only to provide the service and keep it safe, and never to infer characteristics about you.</li>
+  <li><strong>Sensitive personal information</strong>: We use your precise location, account login details, the contents of your messages and your photo check selfie only to provide the service and keep it safe, and never to infer characteristics about you.</li>
   <li><strong>The past 12 months</strong>: The categories of personal information we collect are in section 2, our purposes in section 3, the categories of recipients in sections 8 and 10, and retention in section 12.</li>
   <li><strong>Do Not Track</strong>: The app is not a browser, so it does not respond to browser Do Not Track signals. Please use the app settings above.</li>
 </ul>
