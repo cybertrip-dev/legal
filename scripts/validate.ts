@@ -67,6 +67,17 @@ function checkGame(game: Game): void {
     fail(at, "広告が無いのに adDataDetails が付いている");
   }
 
+  if (game.adConsentMenu !== undefined) {
+    if (!game.hasAds && !game.hasRewardedAds) fail(at, "広告が無いのに adConsentMenu が付いている");
+    if (!game.adConsentMenu.trim() || game.adConsentMenu.trim().endsWith(".")) {
+      fail(at, `adConsentMenu はメニューの場所だけを書くこと（末尾のピリオドは不要）: "${game.adConsentMenu}"`);
+    }
+  }
+
+  if (game.storageNote !== undefined && !/^[A-Z][^]*\.$/.test(game.storageNote)) {
+    fail(at, `storageNote は大文字で始め、ピリオドで終えること: "${game.storageNote}"`);
+  }
+
   // 広告除去を売っているのに広告が無い、という矛盾
   if (!game.hasAds && !game.hasRewardedAds && /remove ads/i.test(game.purchaseItems)) {
     fail(at, "広告が無いのに Remove Ads を販売している");
