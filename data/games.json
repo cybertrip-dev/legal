@@ -2733,7 +2733,7 @@
     },
     {
       "slug": "clearspace",
-      "title": "Clearspace 3D",
+      "title": "Clearspace",
       "genre": "a calm block puzzle on a 9-by-9 board",
       "mechanic": "Pieces come in pairs: drag them onto the board, keep one in reserve if you like, and fill whole rows and columns to clear them. Every new pair can be placed in at least one order when it appears.",
       "storedData": "unfinished games, records, milestones, daily results, chosen theme, and settings",
