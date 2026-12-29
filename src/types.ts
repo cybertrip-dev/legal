@@ -62,6 +62,16 @@ export interface Game {
    * 項目ごとに書く。Google Play の「データ セーフティ」の申告と内容をそろえるゲームで true にする。
    */
   adDataDetails?: boolean;
+  /**
+   * 欧州での広告の同意を、ゲームの中で変えられる場所。例: "Settings → Ad privacy choices"。
+   * 無ければ触れない（従来の文面のまま）。
+   */
+  adConsentMenu?: string;
+  /**
+   * 「Data we store on your device」に足す段落。端末のバックアップに入ることや、前の大きな版から
+   * データをどう引き継ぐかなど、そのゲームだけの事情を書く。大文字で始まり、ピリオドで終わる文。
+   */
+  storageNote?: string;
   /** 実際に要求する端末機能。無ければ空配列。 */
   permissions: Permission[];
   /** Google Play でも配信しているか。広告 ID・Play Billing・Play での解約方法の記述を足す。 */

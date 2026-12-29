@@ -169,7 +169,9 @@ export function privacyPage(game: Game, meta: GamesFile): string {
 
   const offline = game.offlinePlayable ? " The game is fully playable offline." : "";
   sections.push(`<h2>Data we store on your device</h2>
-<p>${wrap(`Your ${esc(game.storedData)} are saved <strong>only on your device</strong> (local storage). We do not operate a server and do not receive, sell, or share this data.${offline} This data exists only for as long as the app is installed &mdash; deleting the app permanently deletes it, and we keep no copy.`)}</p>`);
+<p>${wrap(`Your ${esc(game.storedData)} are saved <strong>only on your device</strong> (local storage). We do not operate a server and do not receive, sell, or share this data.${offline} This data exists only for as long as the app is installed &mdash; deleting the app permanently deletes it, and we keep no copy.`)}</p>${
+    game.storageNote ? `\n<p>${wrap(esc(game.storageNote))}</p>` : ""
+  }`);
 
   if (game.hasAds || game.hasRewardedAds) {
     const removal =
@@ -203,7 +205,11 @@ region, ads may be personalized or non-personalized.</p>
       }
   <li>In the European Economic Area and the United Kingdom, a consent dialog is
       shown before any ads are served. Personalized ads are shown only with your
-      consent; otherwise ads are non-personalized.</li>
+      consent; otherwise ads are non-personalized.${
+        game.adConsentMenu
+          ? `\n      You can change your choice at any time in the game, in <strong>${esc(game.adConsentMenu)}</strong>.`
+          : ""
+      }</li>
   <li>Google's handling of this data is governed by its own policy:
       <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
   <li>How Google uses data from apps that use its services:
@@ -263,6 +269,10 @@ personal information from them.</p>`);
       choices.push(`  <li>On Android, delete or reset the advertising ID in <strong>Settings &rarr; Privacy &rarr;
       Ads</strong>.</li>`);
     }
+  }
+  if (game.adConsentMenu) {
+    choices.push(`  <li>In the European Economic Area and the United Kingdom, change your ad consent in the
+      game, in <strong>${esc(game.adConsentMenu)}</strong>.</li>`);
   }
   for (const p of game.permissions) {
     const { label, path } = PERMISSION_SETTINGS[p];
