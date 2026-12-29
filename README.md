@@ -1,7 +1,7 @@
 # legal — 全ゲームのサポート / プライバシーページ
 
 App Store Connect に登録する **サポート URL** と **プライバシーポリシー URL** を、
-全ゲーム分まとめてホストするリポジトリ。GitHub Pages がそのまま配信する。
+全ゲーム分まとめてホストするリポジトリ。Cloudflare Workers（静的アセット）が `make dist` の出力を配信する。
 
 ゲームごとに repo を分けず 1 つに集約しているのは、文面の変更が必ず全ゲーム一斉に
 発生するため（AdMob の仕様変更、GDPR / ATT 対応、会社表記の変更など）。
@@ -10,13 +10,13 @@ App Store Connect に登録する **サポート URL** と **プライバシー�
 ## URL
 
 ```
-https://cybertrip-dev.github.io/legal/<repo名>/            サポート
-https://cybertrip-dev.github.io/legal/<repo名>/privacy.html プライバシーポリシー
+https://legal.cybertrip.jp/<repo名>/            サポート
+https://legal.cybertrip.jp/<repo名>/privacy.html プライバシーポリシー
 ```
 
-例: `https://cybertrip-dev.github.io/legal/neon-glide/privacy.html`
+例: `https://legal.cybertrip.jp/neon-glide/privacy.html`
 
-索引ページは https://cybertrip-dev.github.io/legal/ 。
+索引ページは https://legal.cybertrip.jp/ 。
 
 ## 使い方
 
@@ -24,6 +24,7 @@ https://cybertrip-dev.github.io/legal/<repo名>/privacy.html プライバシー�
 make            # 生成 + 検査（通常はこれだけ）
 make generate   # data/games.json から HTML を生成
 make check      # games.json と生成済み HTML の検査
+make dist       # 公開用の dist/ を作る（HTML だけ。src・data は含めない）
 make preview    # ローカルで見た目を確認
 ```
 
@@ -34,7 +35,7 @@ make preview    # ローカルで見た目を確認
 
 1. `data/games.json` の `games` に 1 要素足す。フィールドの意味は `src/types.ts` を参照。
 2. `make` を実行。
-3. 差分をコミットして push。GitHub Pages が数十秒で反映する。
+3. 差分をコミットして push。Cloudflare が数分で再ビルドして反映する。
 4. App Store Connect に上記 2 つの URL を登録。
 
 `genre` と `mechanic` と `storedData` はテンプレートの穴に文法的に収まる形で書く:
