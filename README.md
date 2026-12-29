@@ -10,7 +10,7 @@ App Store Connect に登録する **サポート URL** と **プライバシー�
 ## URL
 
 ```
-https://legal.cybertrip.jp/<repo名>/            サポート
+https://legal.cybertrip.jp/<repo名>/index.html サポート
 https://legal.cybertrip.jp/<repo名>/privacy.html プライバシーポリシー
 ```
 
