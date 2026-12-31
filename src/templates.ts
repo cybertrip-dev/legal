@@ -216,13 +216,19 @@ region, ads may be personalized or non-personalized.</p>${game.adPartners ? AD_P
       reset it in Android <strong>Settings &rarr; Privacy &rarr; Ads</strong> (wording varies by device).</li>`
           : ""
       }
-  <li>In the European Economic Area and the United Kingdom, a consent dialog is
+${
+        game.adsJapanStorefrontOnly
+          ? `  <li>Ads are shown only when the app was downloaded from the <strong>App Store in
+      Japan</strong>. On every other storefront the app shows no ads and does not start the
+      advertising SDK, so none of the data described here is sent.</li>`
+          : `  <li>In the European Economic Area and the United Kingdom, a consent dialog is
       shown before any ads are served. Personalized ads are shown only with your
       consent; otherwise ads are non-personalized.${
         game.adConsentMenu
           ? `\n      You can change your choice at any time in the game, in <strong>${esc(game.adConsentMenu)}</strong>.`
           : ""
-      }</li>
+      }</li>`
+      }
   <li>Google's handling of this data is governed by its own policy:
       <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
   <li>How Google uses data from apps that use its services:
