@@ -73,6 +73,11 @@ export interface Game {
    */
   adConsentMenu?: string;
   /**
+   * 広告を、日本の App Store から入れたときにだけ出すゲームで true にする。欧州の同意ダイアログの項目を、
+   * 「ほかの国と地域のストアでは広告を出さず、広告 SDK も始めない」に置き換える。無ければ従来の文面のまま。
+   */
+  adsJapanStorefrontOnly?: boolean;
+  /**
    * 「Data we store on your device」に足す段落。端末のバックアップに入ることや、前の大きな版から
    * データをどう引き継ぐかなど、そのゲームだけの事情を書く。大文字で始まり、ピリオドで終わる文。
    */

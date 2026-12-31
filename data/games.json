@@ -2728,10 +2728,13 @@
       "storedData": "run progress, prize shelf, records, on-device play statistics, and settings",
       "offlinePlayable": true,
       "hasAds": false,
-      "hasRewardedAds": false,
+      "hasRewardedAds": true,
       "purchaseModel": "none",
       "purchaseItems": "",
-      "permissions": []
+      "permissions": [],
+      "adDataDetails": true,
+      "adsJapanStorefrontOnly": true,
+      "lastUpdated": "December 31, 2026"
     },
     {
       "slug": "maglings",
