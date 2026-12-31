@@ -63,6 +63,11 @@ export interface Game {
    */
   adDataDetails?: boolean;
   /**
+   * AdMob メディエーションの入札に Meta Audience Network と Pangle が加わっているか。
+   * 渡りうるデータと、両社のポリシーへのリンクを足す。
+   */
+  adPartners?: boolean;
+  /**
    * 欧州での広告の同意を、ゲームの中で変えられる場所。例: "Settings → Ad privacy choices"。
    * 無ければ触れない（従来の文面のまま）。
    */

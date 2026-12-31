@@ -67,6 +67,10 @@ function checkGame(game: Game): void {
     fail(at, "広告が無いのに adDataDetails が付いている");
   }
 
+  if (game.adPartners && !game.hasAds && !game.hasRewardedAds) {
+    fail(at, "広告が無いのに adPartners が付いている");
+  }
+
   if (game.adConsentMenu !== undefined) {
     if (!game.hasAds && !game.hasRewardedAds) fail(at, "広告が無いのに adConsentMenu が付いている");
     if (!game.adConsentMenu.trim() || game.adConsentMenu.trim().endsWith(".")) {
