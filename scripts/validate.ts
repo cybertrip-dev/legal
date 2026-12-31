@@ -71,6 +71,11 @@ function checkGame(game: Game): void {
     fail(at, "広告が無いのに adPartners が付いている");
   }
 
+  if (game.adsJapanStorefrontOnly) {
+    if (!game.hasAds && !game.hasRewardedAds) fail(at, "広告が無いのに adsJapanStorefrontOnly が付いている");
+    if (game.adConsentMenu !== undefined) fail(at, "adsJapanStorefrontOnly のゲームは欧州で広告を出さないので、adConsentMenu は付けられない");
+    if (game.android) fail(at, "adsJapanStorefrontOnly は App Store の文面だけを持つ（android とは併用できない）");
+  }
   if (game.adConsentMenu !== undefined) {
     if (!game.hasAds && !game.hasRewardedAds) fail(at, "広告が無いのに adConsentMenu が付いている");
     if (!game.adConsentMenu.trim() || game.adConsentMenu.trim().endsWith(".")) {
