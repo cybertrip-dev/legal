@@ -2444,17 +2444,19 @@
       "slug": "timber-chop",
       "title": "TIMBER CHOP",
       "genre": "a two-woodcutter rhythm chopping game",
-      "mechanic": "Two woodcutters stand on either side of a giant tree that slides down toward a spinning saw. Tap the left or right half of the screen on the beat to chop each branch as it reaches the line, and work your way from EASY to HARD across 19 stages.",
-      "storedData": "scores and stage records, last chosen stage, player name, chips, XP, unlocked axes, Daily Run records, streaks, mission progress, subscription status, ad timing, a short error log, and settings",
+      "mechanic": "Two woodcutters stand on either side of a giant tree that slides down toward a spinning saw. Tap the left or right half of the screen on the beat to chop each branch as it reaches the line: every branch is a note, and every stage is a piece of classical music. There are 90 of them, 10 EASY, 30 NORMAL and 50 HARD.",
+      "storedData": "score, medal and full combo for each song, run history, last chosen song, player name, chips, XP, unlocked axes, Daily Run records, streaks, quest progress, subscription status, ad timing, a short error log, and settings",
       "offlinePlayable": true,
       "hasAds": true,
       "hasRewardedAds": true,
+      "adPartners": true,
       "purchaseModel": "subscription",
       "purchaseItems": "",
-      "subscriptionPerk": "unlocks the 10 pro stages",
+      "subscriptionName": "Premium",
+      "subscriptionPerk": "unlocks every HARD song",
       "permissions": [],
       "android": true,
-      "lastUpdated": "December 10, 2026"
+      "lastUpdated": "December 31, 2026"
     },
     {
       "slug": "times-tap",

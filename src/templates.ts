@@ -105,6 +105,19 @@ shares it with Google for advertising, analytics, and fraud prevention:</p>
   <li><strong>Device identifiers</strong> &mdash; such as the advertising ID.</li>
 </ul>`;
 
+/** AdMob の入札に加わる広告会社の説明。 */
+const AD_PARTNERS = `
+<p>AdMob mediation lets other ad networks bid for the same ad slot. The app currently
+works with <strong>Meta Audience Network</strong> and <strong>Pangle</strong> (operated by
+ByteDance group companies). When they take part, they may receive the same kinds of data
+as above, such as the device advertising identifier, IP address, and ad interaction data,
+and they process it under their own privacy policies. On iOS, the ATT answer is passed to
+Meta, and declining ATT limits personalized ads from it as well. In the EEA and the UK,
+these partners are listed in the consent dialog and are used only as that consent allows.</p>
+<p>Their policies:
+Meta <a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a>,
+Pangle <a href="https://www.pangleglobal.com/privacy">pangleglobal.com/privacy</a>.</p>`;
+
 /** 文中でのサブスクの呼び名。名前が決まっていれば引用符で添える。 */
 function subscriptionLabel(game: Game): string {
   const name = game.subscriptionName ?? (game.subscriptionPerk ? "" : "Remove Ads");
@@ -193,7 +206,7 @@ export function privacyPage(game: Game, meta: GamesFile): string {
 <p>The app shows ads through <strong>Google AdMob</strong>. To serve ads, Google may
 collect and process data such as a device advertising identifier, ad interaction data,
 and approximate, coarse information about your device. Depending on your choices and
-region, ads may be personalized or non-personalized.</p>
+region, ads may be personalized or non-personalized.</p>${game.adPartners ? AD_PARTNERS : ""}
 <ul>
   <li>On iOS, we ask for permission via <strong>App Tracking Transparency (ATT)</strong>
       before any tracking for personalized ads. If you decline, you still see ads, but
