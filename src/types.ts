@@ -78,6 +78,11 @@ export interface Game {
    */
   adsJapanStorefrontOnly?: boolean;
   /**
+   * 「Advertising」の終わりに足す文。全画面の広告がどこで出るかや、広告の報告のしかたなど、そのゲームだけの
+   * 事情を書く。大文字で始まり、ピリオドで終わる文。無ければ従来の文面のまま。
+   */
+  adNote?: string;
+  /**
    * 「Data we store on your device」に足す段落。端末のバックアップに入ることや、前の大きな版から
    * データをどう引き継ぐかなど、そのゲームだけの事情を書く。大文字で始まり、ピリオドで終わる文。
    */
