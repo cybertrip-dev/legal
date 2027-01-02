@@ -200,7 +200,7 @@ export function privacyPage(game: Game, meta: GamesFile): string {
     const rewarded = game.hasRewardedAds
       ? "Rewarded ads are always optional and never gate game content."
       : "";
-    const closing = [removal, rewarded].filter(Boolean).join(" ");
+    const closing = [removal, game.adNote && esc(game.adNote), rewarded].filter(Boolean).join(" ");
 
     sections.push(`<h2>Advertising</h2>
 <p>The app shows ads through <strong>Google AdMob</strong>. To serve ads, Google may
