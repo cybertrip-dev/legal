@@ -87,6 +87,11 @@ function checkGame(game: Game): void {
     fail(at, `storageNote は大文字で始め、ピリオドで終えること: "${game.storageNote}"`);
   }
 
+  if (game.adNote !== undefined) {
+    if (!game.hasAds && !game.hasRewardedAds) fail(at, "広告が無いのに adNote が付いている");
+    if (!/^[A-Z][^]*\.$/.test(game.adNote)) fail(at, `adNote は大文字で始め、ピリオドで終えること: "${game.adNote}"`);
+  }
+
   // 広告除去を売っているのに広告が無い、という矛盾
   if (!game.hasAds && !game.hasRewardedAds && /remove ads/i.test(game.purchaseItems)) {
     fail(at, "広告が無いのに Remove Ads を販売している");
