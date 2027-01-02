@@ -1,3 +1,4 @@
 node_modules/
 .tmp-*.mjs
 .DS_Store
+dist/

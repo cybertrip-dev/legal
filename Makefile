@@ -1,7 +1,7 @@
 PORT ?= 8081
 OPEN := $(shell command -v open >/dev/null 2>&1 && echo open || echo xdg-open)
 
-.PHONY: all generate check typecheck preview install clean
+.PHONY: all generate check typecheck preview dist install clean
 
 all: generate check
 
@@ -34,5 +34,11 @@ preview: generate
 	@( sleep 1 && $(OPEN) "http://localhost:$(PORT)" ) &
 	npx esbuild --servedir=. --serve=0.0.0.0:$(PORT)
 
+# 公開するのは HTML だけ。src・data・scripts はリポジトリに残し、配信物に含めない
+dist:
+	rm -rf dist
+	mkdir dist
+	find . -name '*.html' -not -path './dist/*' -not -path './node_modules/*' -not -path './.git/*' -print0 | tar --null -T - -cf - | tar -xf - -C dist
+
 clean:
-	rm -rf node_modules .tmp-*.mjs
+	rm -rf node_modules .tmp-*.mjs dist
