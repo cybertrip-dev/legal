@@ -2724,17 +2724,18 @@
       "slug": "tsukamu",
       "title": "TSUKAMU",
       "genre": "a claw machine game with real physics",
-      "mechanic": "Read each machine's quirks, steer the claw, and drop plush prizes in as few tries as you can across a run of machines.",
-      "storedData": "run progress, prize shelf, records, on-device play statistics, and settings",
+      "mechanic": "Read each machine's quirks, steer the claw, and drop plush prizes in as few tries as you can.",
+      "storedData": "stage progress, points and decorations, prize shelf, records, on-device play statistics, and settings",
       "offlinePlayable": true,
-      "hasAds": false,
+      "hasAds": true,
       "hasRewardedAds": true,
       "purchaseModel": "none",
       "purchaseItems": "",
       "permissions": [],
       "adDataDetails": true,
       "adsJapanStorefrontOnly": true,
-      "lastUpdated": "December 31, 2026"
+      "adNote": "Full-screen ads may appear after you clear a stage, never in the middle of play. To report an inappropriate ad, open Settings in the app and choose Report an ad.",
+      "lastUpdated": "January 2, 2027"
     },
     {
       "slug": "maglings",
